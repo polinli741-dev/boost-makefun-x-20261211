@@ -23,7 +23,7 @@ for (const post of posts) {
     process.exit(1);
   }
 }
-console.log(`POSTS.json lists ${posts.length} quote posts; copying to output.`);
+console.log(`POSTS.json lists ${posts.length} quote posts, all well-formed; copying to output.`);
 
 mkdirSync(OUTPUT_DIR, { recursive: true });
 try {
